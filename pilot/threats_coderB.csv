@@ -1,0 +1,4 @@
+threat_id,element_id,trust_boundary,stride,description,attack_id,mapping,likelihood,impact,risk_round2,incident_count
+T01,D0,TB1,T,A fraudster sticks their own QR over the merchant's printed QR so customer payments go to the fraudster's account instead of the merchant,,,,,,
+T02,D0,TB1,D,An attacker deliberately tears the printed QR so customers cannot scan it and cannot pay the merchant,,,,,,
+T04,F4,TB1-TB2,I,An attacker uses malware on the customer's phone to leak the customer's personal and bank account details during the scan,,,,,,

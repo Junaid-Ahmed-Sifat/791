@@ -1,0 +1,3 @@
+threat_id,element_id,trust_boundary,stride,description,attack_id,mapping,likelihood,impact,risk_round2,incident_count
+T01,D0,TB1,T,An attacker sticks a fake QR with their own account over the merchant's QR so customer payments go to the attacker instead of the merchant,,,,,,
+T02,D0,TB1,D,An attacker smears ink on or tears part of the merchant's QR so it cannot be scanned and customers cannot pay,,,,,,

@@ -1,0 +1,7 @@
+item,field,coder_1,coder_2
+D0-T,stride_presence,yes,yes
+D0-I,stride_presence,no,no
+D0-D,stride_presence,yes,yes
+F4-T,stride_presence,no,no
+F4-I,stride_presence,no,yes
+F4-D,stride_presence,no,no

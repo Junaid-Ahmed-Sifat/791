@@ -1,0 +1,4 @@
+# SYNTHETIC DEMO DATA. ATT&CK Mobile techniques judged relevant to the flow that no STRIDE threat covers.
+attack_id,technique_name,element_id
+DEMO-T8,Input capture via accessibility abuse,P2
+DEMO-T9,SMS interception of OTP,F5

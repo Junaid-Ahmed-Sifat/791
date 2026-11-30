@@ -1,0 +1,7 @@
+element_id,stride,present,reason_if_no
+D0,T,yes,
+D0,I,no,QR holds only public merchant identity (account ID name city) and no secret; reading it cannot move money; misuse via fake QR is covered under T
+D0,D,yes,
+F4,T,no,QR is read directly by the camera of the payment app; changing data in transit needs a compromised phone which belongs to P2
+F4,I,no,Scanning only reads public QR data into the customer's own phone; no secret is exposed during the scan
+F4,D,no,Blocking the scan on purpose requires damaging or covering the sticker which is covered under D0-D

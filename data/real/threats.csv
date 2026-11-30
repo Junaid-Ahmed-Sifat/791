@@ -1,0 +1,2 @@
+# REAL DATA - fill in one row per item, keep this header
+threat_id,element_id,trust_boundary,stride,description,attack_id,mapping,likelihood,impact,risk_round2,incident_count

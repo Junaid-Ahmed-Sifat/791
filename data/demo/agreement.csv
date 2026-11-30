@@ -1,0 +1,24 @@
+# SYNTHETIC DEMO DATA. One row per coded item per field; coder_1 and coder_2 coded independently.
+item,field,coder_1,coder_2
+T01,stride,T,T
+T02,stride,T,T
+T03,stride,D,D
+T04,stride,T,I
+T05,stride,I,I
+T06,stride,S,S
+T07,stride,R,R
+T08,stride,S,S
+T09,stride,T,T
+T10,stride,E,E
+T11,stride,I,I
+T12,stride,T,T
+T04,mapping,direct,direct
+T05,mapping,partial,none
+T10,mapping,direct,direct
+T11,mapping,direct,direct
+T12,mapping,direct,partial
+T13,mapping,partial,partial
+T16,mapping,partial,partial
+T01,mapping,none,none
+T02,mapping,none,none
+T06,mapping,none,none

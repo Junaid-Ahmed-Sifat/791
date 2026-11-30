@@ -1,0 +1,7 @@
+element_id,stride,present,reason_if_no
+D0,T,yes,
+D0,I,no,QR data is public and meant to be scanned by anyone; misuse of it to make a fake QR is counted under D0-T
+D0,D,yes,
+F4,T,no,Nothing in the QR data is changed on the way from the sticker to the app during the scan
+F4,I,yes,
+F4,D,no,Blocking the scan on purpose needs damaging or covering the sticker which is counted under D0-D

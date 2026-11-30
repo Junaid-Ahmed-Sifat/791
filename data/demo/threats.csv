@@ -1,0 +1,18 @@
+# SYNTHETIC DEMO DATA for testing analysis.py. Not research results. ATT&CK IDs are placeholders.
+threat_id,element_id,trust_boundary,stride,description,attack_id,mapping,likelihood,impact,risk_round2,incident_count
+T01,D0,TB1,T,Look-alike sticker placed over merchant QR,,none,3,3,9,6
+T02,D0,TB1,T,Merchant account field altered and CRC recomputed,,none,2,3,6,1
+T03,D0,TB1,D,QR defaced so it cannot be scanned,,none,2,1,2,0
+T04,F4,TB1-TB2,T,Scan intercepted by malicious QR reader app,DEMO-T1,direct,2,2,4,0
+T05,F4,TB1-TB2,I,Payload logged by third-party scanner,DEMO-T2,partial,1,1,1,0
+T06,F10,TB2-E1,S,Fake payment confirmation screen shown to merchant,,none,3,2,6,3
+T07,F10,TB2-E1,R,Customer denies payment with no verifiable receipt,,none,2,1,2,1
+T08,E2,TB1,S,Fraudster impersonates provider agent to replace QR,,none,2,3,6,2
+T09,F3,TB1,T,Merchant displays QR received from an untrusted source,,none,1,2,2,0
+T10,P2,TB2,E,Malware gains control of payment app,DEMO-T3,direct,1,3,3,0
+T11,P2,TB2,I,Screen overlay captures PIN,DEMO-T4,direct,2,3,6,1
+T12,P2,TB2,T,Repackaged app alters payee before submission,DEMO-T5,direct,1,3,3,0
+T13,F6,TB2-TB3,I,Payment request intercepted on network,DEMO-T6,partial,1,2,2,0
+T14,P3,TB3,D,Switch outage blocks QR payments,,none,1,3,3,1
+T15,D2,TB3,R,Ledger tampering hides fraudulent transfer,,none,1,2,2,0
+T16,D1,TB4,T,Merchant registry entry altered by insider,DEMO-T7,partial,1,3,4,0
